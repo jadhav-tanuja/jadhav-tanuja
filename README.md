@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi there 👋, I'm Tanuja Jadhav
 
-<!--
-**jadhav-tanuja/jadhav-tanuja** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 MCA Graduate  
+💼 Python Web Development Intern  
+💻 Aspiring Java & Python Developer  
+🌱 Currently learning Java Full Stack Development  
 
-Here are some ideas to get you started:
+## 🛠️ Skills
+- Java
+- Python
+- HTML, CSS, JavaScript
+- Bootstrap
+- PHP
+- MySQL
+- Flask
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📫 Connect with me
+- LinkedIn: https://linkedin.com/in/tanuja-jadhav-99499a2a5
